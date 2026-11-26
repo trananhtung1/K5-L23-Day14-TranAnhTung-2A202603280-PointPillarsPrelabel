@@ -16,17 +16,23 @@ Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (l
 | Cấu hình | Xóa | Thêm | Sửa | Chi phí |
 |---|---:|---:|---:|---:|
 | Gốc | 48 | 11 | 9 | 29.9 |
-| `best_config.json` | | | | |
+| `best_config.json` | 21 | 15 | 9 | 25.8 |
 
-- Tham số đã đổi trong `best_config.json`: ...
-- Kết quả leave-one-out (dán các dòng `scripts/pp_sweep.py` in ra): ...
+- Tham số đã đổi trong `best_config.json`: `score_thr` 0.1 → 0.4 (giữ `min_points=0`). Với `score_thr=0.4`, `min_points` = 0, 5, 10 cho cùng chi phí 25.8.
+- Kết quả leave-one-out (dán các dòng `scripts/pp_sweep.py` in ra):
+
+  ```
+  s01f24: cấu hình chọn {'score_thr': '0.5', 'min_points': '0'} → 13.7 (tốt nhất có thể 12.8)
+  s03f47: cấu hình chọn {'score_thr': '0.1', 'min_points': '10'} → 10.4 (tốt nhất có thể 7.3)
+  s04f36: cấu hình chọn {'score_thr': '0.4', 'min_points': '0'} → 5.7 (tốt nhất có thể 4.8)
+  ```
 - Cấu hình có ổn định trên từng frame không? Vì sao tôi vẫn chọn (hoặc không chọn) nó: ...
 
 ## 3. Trước/sau (bước 8)
 
-![so sánh](../../d14_2A202603280/compare/<frame>.jpg)
+![so sánh](../../d14_2A202603280/compare/s03f47.jpg)
 
-- `scripts/pp_compare.py` báo giảm (hoặc tăng) ...% công sửa trên tập A.
+- `scripts/pp_compare.py` báo giảm 14% công sửa trên tập A (29.9 → 25.8 trên 3 frame). Theo frame: s01f24 13.3 → 12.8, s03f47 11.0 → 7.3, s04f36 5.6 → 5.7.
 - Dự đoán ở mục 1 đúng hay sai? Giải thích bằng số box xóa/thêm/sửa: ...
 
 ## 4. Tập B
