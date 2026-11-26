@@ -1,0 +1,5 @@
+frame     box  lớp
+s01f24     31  {'Car': 25, 'Cyclist': 5, 'Pedestrian': 1}  cảnh báo kích thước=0  2.9s  | xóa 11 thêm 7 sửa 6 → chi phí 13.3
+s03f47     40  {'Car': 27, 'Cyclist': 12, 'Pedestrian': 1}  cảnh báo kích thước=1  2.2s  | xóa 30 thêm 1 sửa 2 → chi phí 11.0
+s04f36     19  {'Car': 17, 'Cyclist': 2}  cảnh báo kích thước=0  2.0s  | xóa 7 thêm 3 sửa 1 → chi phí 5.6
+TỔNG (3 frame có nhãn): GT 53, dự đoán 90, khớp 42, xóa 48, thêm 11, sửa 9 → chi phí 29.9
